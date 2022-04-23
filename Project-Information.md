@@ -1,6 +1,13 @@
-# General Project Information
+## App Flow
+This section explains the general flow of the app and what is done when.
 
+The app starts by running the Manager scene. On the start of the Manager scene, it runs the `Start()` method in the `SceneManagement.cs` script. This loads the URP, ARFoundation, StartUI, and TrackingQuality scenes. These scenes are loaded to initialize the application, as well as ask the user whether the app is tracking properly. 
 
+Once the user confirms or continues, it runs the `LoadMainScene()` method in the `SceneManagement.cs` script. This unloads the StartUI and TrackingQuality scenes, then loads the HiveL2, TouchUI, and TrackingQuality scenes. HiveL2 is the starting area for the user, and TrackingQuality is reloaded to ensure it sits on top of the other scenes. This may not be a good method and it may be something to look into in the future.
+
+At this point the user is in the AR world. Tracking and movement is handled by ARFoundation. The TouchUI class draws a menu button to the top right of the screen. If the user presses the button, it will toggle the submenu. 
+
+If any functionality is added, this wiki page should be updated. 
 
 ## Tools
 This project was created using Unity 2021.2.10F1 as well as AR Foundation to allow the user to Interactively walk around the Hive. The current version of the app is optimized to build for Android 7+ (API 24+). Some of the other packages used include the ARCore, ARKit, XR Plugin Management, and Universal Render Pipeline. Some external tools that we use are Git, Blender, and a Code Editor.

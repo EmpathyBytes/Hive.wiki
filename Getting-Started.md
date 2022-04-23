@@ -10,7 +10,8 @@ These are the tools you'll need. Go to "Page Name" to learn more about these too
 - Git: https://git-scm.com/downloads
 - Github Desktop: https://desktop.github.com/
 
-#### Users on Windows 11 (winget) can install many of the required tools using this script in the command line 
+#### Users on Windows 11
+You can install all of the above programs with this command line script
 ```
 winget install --id=UnityTechnologies.UnityHub -e -h
 winget install --id=BlenderFoundation.Blender -e -h
@@ -18,10 +19,10 @@ winget install --id=Git.Git -e -h
 winget install --id=GitHub.GitHubDesktop -e -h
 ```
 
-### Script Editor (Choose one, if you're unsure, use Microsoft Visual Studio)
-- Visual Studio Code: https://code.visualstudio.com/Download
-- Jetbrains Rider: https://www.jetbrains.com/rider/
+### Script Editor (Choose one)
 - Microsoft Visual Studio: You can install this alongside your Unity Editor, or [download here](https://visualstudio.microsoft.com/) if that doesn't work
+- Jetbrains Rider: https://www.jetbrains.com/rider/
+- Visual Studio Code: https://code.visualstudio.com/Download
 
 ### Install Unity Editor
 Once you've signed in and setup Unity Hub, go to the [Unity Download Archive](https://unity3d.com/get-unity/download/archive) and download Unity 2021.2.10. To install through unity hub, click the Unity Hub download button and you should be prompted to choose any additional modules to install alongside the Unity Editor. 

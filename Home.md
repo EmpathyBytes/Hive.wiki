@@ -7,6 +7,6 @@ This project was created as part of the Empathy Bytes VIP initiative to spread e
 
 ## Package Info Pages
 - [AR Foundation](https://github.com/EmpathyBytes/Hive/wiki/About-ARFoundation)
-- [Universal Render Pipeline](https://github.com/EmpathyBytes/Hive/wiki/About-URP)
+- [Universal Render Pipeline](https://github.com/EmpathyBytes/Hive/wiki/About-Universal-Render-Pipeline)
 
 

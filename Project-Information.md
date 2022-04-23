@@ -1,6 +1,8 @@
 ## App Flow
 This section explains the general flow of the app and what is done when.
 
+Scenes are loaded Additively in this program. This means that instead of needing to unload a previous scene to add a new one, new scenes are loaded on top of the old ones. To remove old scenes, you need to unload them. To see how to do this in Unity Scripting, look at the `SceneManagement.cs` script.
+
 The app starts by running the Manager scene. On the start of the Manager scene, it runs the `Start()` method in the `SceneManagement.cs` script. This loads the URP, ARFoundation, StartUI, and TrackingQuality scenes. These scenes are loaded to initialize the application, as well as ask the user whether the app is tracking properly. 
 
 Once the user confirms or continues, it runs the `LoadMainScene()` method in the `SceneManagement.cs` script. This unloads the StartUI and TrackingQuality scenes, then loads the HiveL2, TouchUI, and TrackingQuality scenes. HiveL2 is the starting area for the user, and TrackingQuality is reloaded to ensure it sits on top of the other scenes. This may not be a good method and it may be something to look into in the future.

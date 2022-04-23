@@ -5,4 +5,8 @@ This project was created as part of the Empathy Bytes VIP initiative to spread e
 - [Getting Started](https://github.com/EmpathyBytes/Hive/wiki/Getting-Started)
 - [General Project Info](https://github.com/EmpathyBytes/Hive/wiki/Project-Information)
 
+## Package Info Pages
+- [AR Foundation](https://github.com/EmpathyBytes/Hive/wiki/About-ARFoundation)
+- [Universal Render Pipeline](https://github.com/EmpathyBytes/Hive/wiki/About-URP)
+
 

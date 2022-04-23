@@ -13,3 +13,15 @@ If this option doesn't show up, check your Package Manager to see if this packag
 For ARFoundation to work, there must be an AR Session, AR Session Origin, and AR Camera. 
 
 The AR Session is what handles all the AR calculations. There isn't much here, it just needs to be present. The way that the AR Session is handled in this project is that it sits in the ARFoundation scene. Since scenes are loaded Additively, they're simply stacked on top of each other. Since the ARFoundation scene is never unloaded, it will always be there to process AR.
+
+The AR Session Origin is a gameobject that acts as the origin to the entire world. There should only be 1 AR Session Origin loaded at any time. **If you need to add something to the scene, add it under the AR Session Origin.**
+
+The AR Camera is just a regular camera with some extra scripts. If you want the camera background to be passed through and drawn on the display, add an AR Camera Background component to the camera. 
+
+You shouldn't need to create all of these yourself. If you have a blank scene open, you can go to `GameObject > XR > Convert Main Camera to XR Rig`, and it will automatically convert everything for you.
+
+## ARFoundation and Movement
+Traditionally, Unity games simulate movement by moving the camera in the direction of the movement. However, ARFoundation prevents you from moving the camera using scripts. The way that you can simulate movement is by moving the rest of the world in the opposite direction. An easy way to do this is by creating a blank GameObject under your AR Session Origin. Then put all your non-camera game objects under this GameObject, then move that around in the opposite direction by subtracting your movement from the transform position of that blank GameObject.
+
+## ARFoundation and URP
+This project uses the Universal Render Pipeline, one of Unity's scriptable render pipelines which is optimized to run on lower power devices. For the camera feed to be rendered by URP, you need to add a component to your URP Renderer. Open your URP Render Asset and click "Add Renderer Feature" and select "AR Background Renderer Feature".
